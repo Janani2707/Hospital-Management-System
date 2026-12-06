@@ -2,6 +2,10 @@
 
 require_once "importance.php"; 
 
+if(!User::loggedIn()){
+	Config::redir("login.php");
+}
+
 if(isset($_GET['action'])){
 	$action = $_GET['action'];
 }

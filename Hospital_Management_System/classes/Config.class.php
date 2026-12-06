@@ -23,6 +23,7 @@ class Config{
 	// editing these methods may lead to false data due to misconfiguration.
 	public static function redir($page){
 		header("Location: $page"); 
+		exit;
 	}
 
 	public static function includeD(){
